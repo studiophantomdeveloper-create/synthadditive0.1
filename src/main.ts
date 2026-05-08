@@ -14,6 +14,8 @@ const WHATSAPP_ICON = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor
 
 const TRASH_ICON = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>`;
 
+const HOME_ICON = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>`;
+
 // ── Products Data ──────────────────────────────────────
 const products = [
   { name: "Pro Synth Kit Vol 1", price: 30, currency: "R$" },
@@ -119,6 +121,9 @@ function renderLayout() {
           <!-- Back button appears here dynamically -->
         </div>
         <div class="social-links">
+          <a href="https://phantomstudio-five.vercel.app/" class="social-link" title="Home">
+            ${HOME_ICON}
+          </a>
           <a href="https://instagram.com" target="_blank" class="social-link" title="Instagram">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
           </a>
@@ -137,7 +142,7 @@ function renderLayout() {
           </button>
         </div>
       </div>
-      <div class="footer-copy">&copy; 2026 Phantom Studio. All rights reserved.</div>
+      <div class="footer-copy">@ Grull Picture Web - Derechos Reservados - Juan Sanz</div>
     </footer>
   `;
 
@@ -149,6 +154,8 @@ function renderLayout() {
       showProductsPage();
     }
   });
+
+
 }
 
 // ── Synth Page ─────────────────────────────────────────
